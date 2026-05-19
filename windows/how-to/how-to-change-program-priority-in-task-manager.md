@@ -6,7 +6,7 @@ Sometimes Windows performance issues are caused by applications using a higher C
 
 One of the example is the problem in this picture below, impact on system where user doesn't use very often these applications or sometimes. 
 
-![Impact-of-some-apps](/images/high-impact-on-windows-apps.png)
+![Impact-of-some-apps](/windows/how-to/images/high-impact-on-windows-apps.png)
 
 Impact on performance,priority level is possible to change in Windows Task Manager.
 
@@ -15,7 +15,7 @@ Steps to change Process Priority:
 1. Shortcut for openin Task Manager is CTRL + ALT + DEL, blue window will appear where user can select Task Manager
 2. Click on Details tab, and it will appear identical like this one on picture: 
 
-![Example-of-TM](/images/task_manager.png)
+![Example-of-TM](/windows/how-to/images/task_manager.png)
 
 3. User need to locate the running application (program), it can be chrome.exe, mintty.exe. If you are not sure, always check first using option ' Open file location'. This option is available on the right click of process.
    
